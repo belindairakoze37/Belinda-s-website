@@ -1,0 +1,87 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+body{
+    background-color: aqua;
+}
+/* This section styles the navigation container  */
+nav{
+    /* turns the navigation container into a flexbox layout */
+    display: flex;
+    float: right;
+    flex-wrap: wrap;
+    /* puts the space between the navigation items */
+    justify-content: space-between;
+    text-align: center;
+}
+/* this  styles the list items inside the navigation  */
+nav ul li {
+    display: inline-block;
+    list-style: none;
+    /* adds space around each list item and prevent them from sticking on each other */
+    margin: 20px;
+}
+/* this styles the link inside the navigation  */
+nav a{
+    border-radius: 50%;
+    background-color: palevioletred;
+    padding: 20px;
+    color: #fff;
+    text-decoration: none;
+    margin: 15px;
+    font-size: 25px;
+}
+nav a:hover{
+    background-color: brown;
+}
+.home{
+    margin-top: 50px;
+    padding: 30px;
+}
+.logo img{
+    width: 150px;
+    height: 150px;
+    object-fit: cover;
+    border-radius: 50%;
+}
+header{
+    background-color: lightcoral;
+}
+footer{
+    background-color: lightcoral;
+    text-align: center;
+    font-weight: bold;
+    font-style: italic;
+    font-family: ' Arial', sans-serif;
+}
+.card-container{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 25px;
+    margin-top: 30px;
+}
+.card{
+    width: 220px;
+    height: 250px;
+    overflow: hidden;
+    border-radius: 30px;
+    /* adds a shadow around the box */
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+    /* This property creates smooth animation when something changes. */
+    transition: transform 0.3s ease, box-shadow 0.3s;
+    background-color: #fff;
+}
+.card img{
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+.card:hover{
+    transform: translateY(-10px);
+    box-shadow: 0 15px 30px rgba(0, 0, 0, 0.2);
+}
+h2,h3,p{
+    text-align: center;
+}

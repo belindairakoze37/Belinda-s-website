@@ -1,0 +1,98 @@
+*{
+    padding: 0;
+    margin: 0;
+}
+body{
+    background-color: aqua;
+}
+header{
+    background-color: lightcoral;
+}
+footer{
+    background-color: lightcoral;
+    text-align: center;
+    font-style: italic;
+    font-weight: 600;
+    bottom: 0;
+    position: fixed;
+    width: 100%;
+}
+.logo img{
+    width: 100px;
+    height: 100px;
+    object-fit: cover;
+    border-radius: 50%;
+    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.1);
+    
+}
+nav{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    margin: 20px;
+}
+nav ul li {
+    display: inline-block;
+    list-style: none;
+    text-align: center;
+
+}
+nav a{
+    border-radius: 50%;
+    background-color: palevioletred;
+    margin: 20px;
+    padding: 20px;
+    color: #fff;
+    text-decoration: none;
+    font-size: 20px;
+}
+nav a:hover{
+    background-color: brown;
+}
+.form-container{
+    margin-top: 30px;
+    display: grid;
+    grid-template-columns: repeat(auto-fit,minmax(200px,1fr));
+    gap: 20px;
+
+}
+.form-control{
+    display: flex;
+    flex-direction: column;
+}
+label{
+    font-size: 20px;
+    margin-bottom: 15px;
+}
+.container{
+    max-width: 900px;
+    margin: 0px auto;
+}
+/* this makes the form centered on the page , smaller in width , have a padding inside , have rounded corners and have a shadow (card-like-design) */
+.apply-box{
+    max-width: 600px;
+    padding: 20px;
+    margin: 0px auto;
+    margin-top: 50px;
+     margin-bottom: 120px;
+    border: 1px solid rgba(255, 255, 255, 0.3);
+     box-shadow: 0 4px 30px rgba(0,0,0,0.1);
+    border-radius: 40px;
+}.button-container{
+    display: flex;
+    justify-content: flex-end;
+    margin-top: 20px;
+}
+button{
+    background-color: #ff4c4c;
+    border: transparent solid
+    10px;
+    color: #fff;
+    border-radius: 6px;
+}
+button:hover{
+    background-color: red;
+    border: 2px solid royalblue;
+    transition: 0.3s ease-out;
+    cursor: pointer;
+}

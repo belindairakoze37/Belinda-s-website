@@ -1,0 +1,66 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+body{
+    background-image: url(../images/hotel.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+.hero{
+    padding: 20px;
+    margin:20px;
+}
+h1,h2,h4{
+    text-align: center;
+    font-weight: bold;
+    font-style: italic;
+    color: black;
+}
+nav{
+    display: flex;
+    float: right;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    text-align: center;
+    
+}
+nav ul li{
+    display: inline-block;
+    list-style: none;
+    margin: 20px;
+    
+}
+nav a{
+    border-radius: 50%;
+    background-color: palevioletred;
+    color: #fff;
+    padding: 20px;
+    text-decoration: none;
+    margin: 15px;
+    font-size: 20px;
+}
+nav a:hover{
+    background-color: brown;
+}
+header{
+background-color: antiquewhite;
+}
+.logo img{
+    width: 100px;
+    height: 100px;
+    object-fit: cover;
+    border-radius: 50%;
+}
+footer{
+    background-color: antiquewhite;
+    color: black;
+    text-align: center;
+    padding: 20px;
+    position: fixed;
+    bottom: 0;
+    width: 100%;
+    font-weight: bold;
+    font-family: 'Arial', sans-serif;
+    font-style: italic;
+}
