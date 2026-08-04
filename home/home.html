@@ -16,10 +16,41 @@
     <!-- main glass container -->
     <div class="main-wrapper">
       <header>
-        <div class="logo">
-          <!-- replace src with your own logo: ../images/m logo.png -->
-          <img src="https://via.placeholder.com/200x80/2f4f3a/dfe8d5?text=🌿+Miika+Eco" alt="Miika Eco Resort logo" width="200" />
-        </div>
+        <!-- Luxury Crest Logo -->
+<svg width="200" height="80" viewBox="0 0 200 80" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="goldGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#f8d64e;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#d4a830;stop-opacity:1" />
+    </linearGradient>
+    <linearGradient id="darkGreen" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#1d4029;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#173323;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+  
+  <!-- Crest background -->
+  <circle cx="35" cy="40" r="28" fill="url(#darkGreen)" opacity="0.9"/>
+  <circle cx="35" cy="40" r="28" fill="none" stroke="url(#goldGrad)" stroke-width="2"/>
+  <circle cx="35" cy="40" r="24" fill="none" stroke="url(#goldGrad)" stroke-width="0.5" opacity="0.3"/>
+  
+  <!-- Star -->
+  <polygon points="35,22 38,30 47,30 40,35 42,44 35,39 28,44 30,35 23,30 32,30" 
+           fill="url(#goldGrad)" opacity="0.8"/>
+  
+  <!-- Leaf accents -->
+  <path d="M22,50 C20,55 24,60 30,58" stroke="#4d8b5e" stroke-width="1.5" fill="none"/>
+  <path d="M48,50 C50,55 46,60 40,58" stroke="#4d8b5e" stroke-width="1.5" fill="none"/>
+  
+  <!-- Text -->
+  <text x="75" y="32" font-family="'Georgia', 'Times New Roman', serif" font-size="18" font-weight="bold" fill="#1d4029" letter-spacing="2">
+    MIIKA
+  </text>
+  <text x="75" y="50" font-family="'Segoe UI', Arial, sans-serif" font-size="8" fill="#3f7850" letter-spacing="3.5" font-weight="600">
+    ECO RESORT HOTEL
+  </text>
+  <line x1="75" y1="40" x2="195" y2="40" stroke="url(#goldGrad)" stroke-width="1.5" opacity="0.5"/>
+</svg>
         <nav>
           <ul>
             <li><a href="home.html"><i class="fas fa-home"></i> Home</a></li>
