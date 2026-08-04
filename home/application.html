@@ -3,109 +3,144 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>application</title>
+    <title>Application · Miika Eco Resort</title>
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css" />
+    <!-- separate CSS file: application.css -->
     <link rel="stylesheet" href="../style/application.css" />
   </head>
   <body>
-    <header>
-      <div class="logo">
-        <img src="../images/m logo.png" alt=" m logo" width="200" />
-      </div>
-      <div>
+    <!-- full-page background -->
+    <div class="page-bg"></div>
+
+    <!-- main glass container -->
+    <div class="main-wrapper">
+      <header>
+        <div class="logo">
+          <!-- replace with your own: ../images/m logo.png -->
+          <img src="https://via.placeholder.com/200x80/2f4f3a/dfe8d5?text=🌿+Miika+Eco" alt="Miika Eco Resort logo" width="200" />
+        </div>
         <nav>
           <ul>
-            <li><a href="home.html">Home</a></li>
-            <li><a href="about.html">About</a></li>
-            <li><a href="gallery.html">Gallery</a></li>
-            <li><a href="booking.html">Bookings</a></li>
-            <li><a href="application.html">Application</a></li>
+            <li><a href="home.html"><i class="fas fa-home"></i> Home</a></li>
+            <li><a href="about.html"><i class="fas fa-leaf"></i> About</a></li>
+            <li><a href="gallery.html"><i class="fas fa-images"></i> Gallery</a></li>
+            <li><a href="booking.html"><i class="fas fa-calendar-check"></i> Bookings</a></li>
+            <li><a href="application.html" class="active"><i class="fas fa-user-plus"></i> Application</a></li>
           </ul>
         </nav>
-      </div>
-    </header>
-    <div class="container">
-      <!-- it turns a form into a nice centered box  -->
-      <div class="apply-box">
-        <h1>Application Form</h1>
-        <form>
+      </header>
+
+      <!-- application content -->
+      <section class="application-section">
+        <!-- intro -->
+        <div class="application-intro">
+          <h1><i class="fas fa-paper-plane" style="color: #3f7850; margin-right: 10px;"></i> Application Form</h1>
+          <p class="intro-text">
+            Join the Miika Eco Resort family! We're always looking for passionate,
+            dedicated individuals who share our commitment to sustainability and
+            exceptional hospitality. Fill out the form below to apply for a position
+            at our resort.
+          </p>
+        </div>
+
+        <!-- form section -->
+        <div class="form-section">
           <div class="form-container">
-            <div class="form-control">
-              <label for="first name">First Name</label>
-              <input type="text" />
-            </div>
-            <div class="form-control">
-              <label for="last name">Last name</label>
-              <input type="text" />
-            </div>
-            <div class="form-control">
-              <label for="years">Years Of Experience </label>
-              <label
-                ><input
-                  type="radio"
-                  value="2years"
-                  name="Years of Experience"
-                />2years</label
-              >
-              <label
-                ><input
-                  type="radio"
-                  value="2years"
-                  name="Years of Experience"
-                />4years</label
-              >
-              <label
-                ><input
-                  type="radio"
-                  value="2years"
-                  name="Years of Experience"
-                />6years</label
-              >
-            </div>
-            <div class="form-control">
-              <label for="position">Position</label>
-              <input type="text" placeholder="eg desired position" />
-            </div>
-            <div class="form-control">
-              <label for="email">Email</label>
-              <input type="email" />
-            </div>
-            <div class="form-control">
-              <label for="tel">Phone number</label>
-              <input type="number" />
-            </div>
-            <div class="form-control">
-              <label for="address">Address</label>
-              <input type="text" />
-            </div>
-            <div class="form-control">
-              <label for="pay">Expected pay</label>
-              <input type="currency" />
-            </div>
-            <div class="form-control">
-              <label for="document">Upload CV</label>
-              <input type="file" />
-            </div>
-            <div class="form-control">
-              <label for="photo">Upload photo</label>
-              <input type="file" />
-            </div>
-            <div class="textarea-control">
-              <label for="message">Message</label>
-              <textarea id="message"></textarea>
-            </div>
-            <br />
-            <div class="button-container">
-              <button type="submit">Submit</button>
-            </div>
+            <form>
+              <div class="form-grid">
+                <!-- First Name -->
+                <div class="form-control">
+                  <label for="firstname"><i class="fas fa-user"></i> First Name</label>
+                  <input type="text" id="firstname" placeholder="e.g. Jane" required />
+                </div>
+
+                <!-- Last Name -->
+                <div class="form-control">
+                  <label for="lastname"><i class="fas fa-user"></i> Last Name</label>
+                  <input type="text" id="lastname" placeholder="e.g. Doe" required />
+                </div>
+
+                <!-- Email -->
+                <div class="form-control">
+                  <label for="email"><i class="fas fa-envelope"></i> Email</label>
+                  <input type="email" id="email" placeholder="you@example.com" required />
+                </div>
+
+                <!-- Phone Number -->
+                <div class="form-control">
+                  <label for="phone"><i class="fas fa-phone"></i> Phone Number</label>
+                  <input type="tel" id="phone" placeholder="+256 700 000 000" required />
+                </div>
+
+                <!-- Address -->
+                <div class="form-control">
+                  <label for="address"><i class="fas fa-map-marker-alt"></i> Address</label>
+                  <input type="text" id="address" placeholder="e.g. Kampala, Uganda" />
+                </div>
+
+                <!-- Position -->
+                <div class="form-control">
+                  <label for="position"><i class="fas fa-briefcase"></i> Position</label>
+                  <input type="text" id="position" placeholder="e.g. Front Desk Manager" required />
+                </div>
+
+                <!-- Years of Experience (Radio) -->
+                <div class="form-control experience-group">
+                  <label><i class="fas fa-calendar-alt"></i> Years of Experience</label>
+                  <div class="radio-group">
+                    <label><input type="radio" name="experience" value="2" checked /> 2 years</label>
+                    <label><input type="radio" name="experience" value="4" /> 4 years</label>
+                    <label><input type="radio" name="experience" value="6" /> 6 years</label>
+                    <label><input type="radio" name="experience" value="8" /> 8+ years</label>
+                  </div>
+                </div>
+
+                <!-- Expected Pay -->
+                <div class="form-control">
+                  <label for="pay"><i class="fas fa-money-bill-wave"></i> Expected Pay (UGX)</label>
+                  <input type="text" id="pay" placeholder="e.g. 2,500,000" />
+                </div>
+
+                <!-- Upload CV -->
+                <div class="form-control file-control">
+                  <label for="cv"><i class="fas fa-file-pdf"></i> Upload CV</label>
+                  <input type="file" id="cv" accept=".pdf,.doc,.docx" required />
+                </div>
+
+                <!-- Upload Photo -->
+                <div class="form-control file-control">
+                  <label for="photo"><i class="fas fa-camera"></i> Upload Photo</label>
+                  <input type="file" id="photo" accept=".jpg,.jpeg,.png" />
+                </div>
+
+                <!-- Message (textarea) -->
+                <div class="form-control textarea-control">
+                  <label for="message"><i class="fas fa-comment"></i> Message</label>
+                  <textarea id="message" rows="4" placeholder="Tell us why you'd like to join the Miika Eco Resort team..."></textarea>
+                </div>
+              </div>
+
+              <!-- Submit Button -->
+              <div class="button-container">
+                <button type="submit"><i class="fas fa-paper-plane"></i> Submit Application</button>
+              </div>
+            </form>
           </div>
-        </form>
-      </div>
+        </div>
+      </section>
+
+      <!-- footer -->
+      <footer>
+        <div class="contact-info">
+          <p><i class="fas fa-envelope"></i> miikaecoresorthotel256@gmail.com</p>
+          <p><i class="fab fa-whatsapp"></i> +256 786 543 290</p>
+          <p><i class="fas fa-globe"></i> www.miikaecoresorthotel.com</p>
+        </div>
+        <div class="footer-tag">
+          <i class="fas fa-tree"></i> inspired by nature · since 2022
+        </div>
+      </footer>
     </div>
-    <footer>
-      <h2>Contact us</h2>
-      <p>Email:miikaecoresorthotel256@gmail.com</p>
-      <p>WhatsApp:+256786543290</p>
-      <p>website:www.miikaecoresorthotel.com</p>
-    </footer>
   </body>
 </html>
