@@ -3,91 +3,107 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>gallery</title>
+    <title>Gallery · Miika Eco Resort</title>
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css" />
+    <!-- separate CSS file: gallery.css -->
     <link rel="stylesheet" href="../style/gallery.css" />
   </head>
   <body>
-    <header>
-      <div class="logo">
-        <img src="../images/m logo.png" alt=" m logo" width="200" />
-      </div>
-      <div>
+    <!-- full-page background -->
+    <div class="page-bg"></div>
+
+    <!-- main glass container -->
+    <div class="main-wrapper">
+      <header>
+        <div class="logo">
+          <!-- replace with your own: ../images/m logo.png -->
+          <img src="https://via.placeholder.com/200x80/2f4f3a/dfe8d5?text=🌿+Miika+Eco" alt="Miika Eco Resort logo" width="200" />
+        </div>
         <nav>
           <ul>
-            <li><a href="home.html">Home</a></li>
-            <li><a href="about.html">About</a></li>
-            <li><a href="gallery.html">Gallery</a></li>
-            <li><a href="booking.html">Bookings</a></li>
-            <li><a href="application.html">Application</a></li>
+            <li><a href="home.html"><i class="fas fa-home"></i> Home</a></li>
+            <li><a href="about.html"><i class="fas fa-leaf"></i> About</a></li>
+            <li><a href="gallery.html" class="active"><i class="fas fa-images"></i> Gallery</a></li>
+            <li><a href="booking.html"><i class="fas fa-calendar-check"></i> Bookings</a></li>
+            <li><a href="application.html"><i class="fas fa-user-plus"></i> Application</a></li>
           </ul>
         </nav>
-      </div>
-    </header>
-    <section class="home">
-      <h2>Gallery</h2>
-      <p>
-        Discover the Beauty of Miika Step into a world where nature and luxury
-        come together in perfect harmony. Explore the spaces, experiences, and
-        breathtaking surroundings that make Miika Eco Resort Hotel a destination
-        like no other.
-      </p>
-      <h3>🏡 Accommodation</h3>
+      </header>
 
-      <p>
-        Experience thoughtfully designed rooms and suites that blend modern
-        comfort with natural elegance.
-      </p>
-    </section>
-    <div class="card-container">
-      <div class="card"><img src="../images/view.jpg" alt=" " /></div>
-      <div class="card"><img src="../images/terrace.jpg" alt="" /></div>
-      <div class="card"><img src="../images/suite.jpg" alt="" /></div>
-      <div class="card"><img src="../images/room.jpg" alt="" /></div>
-      <div class="card"><img src="../images/bathroom.jpg" alt="" /></div>
+      <!-- gallery content -->
+      <section class="gallery-section">
+        <!-- intro -->
+        <div class="gallery-intro">
+          <h2><i class="fas fa-images" style="color: #3f7850; margin-right: 10px;"></i> Gallery</h2>
+          <p class="intro-text">
+            Discover the Beauty of Miika — Step into a world where nature and luxury
+            come together in perfect harmony. Explore the spaces, experiences, and
+            breathtaking surroundings that make Miika Eco Resort Hotel a destination
+            like no other.
+          </p>
+        </div>
+
+        <!-- Accommodation -->
+        <div class="category">
+          <h3><i class="fas fa-home" style="color: #3f7850; margin-right: 8px;"></i> Accommodation</h3>
+          <p class="category-desc">Experience thoughtfully designed rooms and suites that blend modern comfort with natural elegance.</p>
+          <div class="card-container">
+            <div class="card"><img src="https://images.unsplash.com/photo-1582719478250-c89cae4dc85b?q=80&w=2070&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" alt="Deluxe room view" /></div>
+            <div class="card"><img src="https://images.unsplash.com/photo-1566665797739-1674de7a421a?q=80&w=1974&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" alt="Terrace with view" /></div>
+            <div class="card"><img src="https://images.unsplash.com/photo-1580587771525-78b9dba3b914?q=80&w=1974&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" alt="Suite interior" /></div>
+            <div class="card"><img src="https://images.unsplash.com/photo-1618773928121-c32242e63f39?q=80&w=2070&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" alt="Cozy room" /></div>
+            <div class="card"><img src="https://images.unsplash.com/photo-1584622650111-993a426fbf0a?q=80&w=2070&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" alt="Bathroom" /></div>
+          </div>
+        </div>
+
+        <!-- Resort & Surroundings -->
+        <div class="category">
+          <h3><i class="fas fa-water" style="color: #3f7850; margin-right: 8px;"></i> Resort & Surroundings</h3>
+          <p class="category-desc">Wake up to stunning landscapes, peaceful gardens, and unforgettable views.</p>
+          <div class="card-container">
+            <div class="card"><img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?q=80&w=2073&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" alt="Beach view" /></div>
+            <div class="card"><img src="https://images.unsplash.com/photo-1585320806297-9794b3e4eeae?q=80&w=1974&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" alt="Gardens" /></div>
+            <div class="card"><img src="https://images.unsplash.com/photo-1571003123894-1f0594d2b5d9?q=80&w=2070&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" alt="Exterior architecture" /></div>
+            <div class="card"><img src="https://images.unsplash.com/photo-1575429198097-0414ec08e8cd?q=80&w=2070&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" alt="Pool area" /></div>
+          </div>
+        </div>
+
+        <!-- Dining -->
+        <div class="category">
+          <h3><i class="fas fa-utensils" style="color: #3f7850; margin-right: 8px;"></i> Dining</h3>
+          <p class="category-desc">Savor beautifully crafted dishes made from fresh, locally sourced ingredients.</p>
+          <div class="card-container">
+            <div class="card"><img src="https://images.unsplash.com/photo-1552566626-52f8b828add9?q=80&w=2070&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" alt="Restaurant interior" /></div>
+            <div class="card"><img src="https://images.unsplash.com/photo-1546069901-ba9599a7e63c?q=80&w=2070&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" alt="Gourmet dish" /></div>
+            <div class="card"><img src="https://images.unsplash.com/photo-1551218808-94e220e084d2?q=80&w=1974&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" alt="Plated dish" /></div>
+            <div class="card"><img src="https://images.unsplash.com/photo-1514933651103-005eec06c04b?q=80&w=1974&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" alt="Bar area" /></div>
+            <div class="card"><img src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?q=80&w=2070&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" alt="Outdoor dining" /></div>
+          </div>
+        </div>
+
+        <!-- Wellness -->
+        <div class="category">
+          <h3><i class="fas fa-spa" style="color: #3f7850; margin-right: 8px;"></i> Wellness & Experiences</h3>
+          <p class="category-desc">Relax, rejuvenate, and reconnect with curated experiences designed for your well-being.</p>
+          <div class="card-container">
+            <div class="card"><img src="https://images.unsplash.com/photo-1544161515-4ab6ce6db874?q=80&w=2070&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" alt="Spa treatment" /></div>
+            <div class="card"><img src="https://images.unsplash.com/photo-1545389336-cf090694435e?q=80&w=1974&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" alt="Yoga session" /></div>
+          </div>
+        </div>
+      </section>
+
+      <!-- footer -->
+      <footer>
+        <div class="contact-info">
+          <p><i class="fas fa-envelope"></i> miikaecoresorthotel256@gmail.com</p>
+          <p><i class="fab fa-whatsapp"></i> +256 786 543 290</p>
+          <p><i class="fas fa-globe"></i> www.miikaecoresorthotel.com</p>
+        </div>
+        <div class="footer-tag">
+          <i class="fas fa-tree"></i> inspired by nature · since 2022
+        </div>
+      </footer>
     </div>
-    <section>
-      <h2>🌊 Resort & Surroundings</h2>
-      <p>
-        Wake up to stunning landscapes, peaceful gardens, and unforgettable
-        views.
-      </p>
-    </section>
-    <div class="card-container">
-      <div class="card"><img src="../images/beach.jpg" alt="beach" /></div>
-      <div class="card"><img src="../images/gardens.jpg" alt="gardens" /></div>
-      <div class="card"><img src="../images/exterior a.jpg" alt="exterior" /></div>
-      <div class="card"><img src="../images/pool.jpg" alt="pool" /></div>
-    </div>
-    <section>
-      <h2>🍽 Dining</h2>
-      <p>
-        Savor beautifully crafted dishes made from fresh, locally sourced
-        ingredients.
-      </p>
-    </section>
-    <div class="card-container">
-      <div class="card"><img src="../images/interior.jpg" alt="" /></div>
-      <div class="card"><img src="../images/dish a.jpg" alt="" /></div>
-      <div class="card"><img src="../images/dish b.jpg" alt="" /></div>
-      <div class="card"><img src="../images/bar area.jpg" alt="" /></div>
-      <div class="card"><img src="../images/outdoor dining.jpg" alt="" /></div>
-    </div>
-    <section>
-      <h2>💆 Wellness & Experiences</h2>
-      <p>
-        Relax, rejuvenate, and reconnect with curated experiences designed for
-        your well-being.
-      </p>
-    </section>
-    <div class="card-container">
-      <div class="card"><img src="../images/spa.jpg" alt="" /></div>
-      <div class="card"><img src="../images/yoga.jpg" alt="" /></div>
-    </div>
-    <footer>
-      <h2>Contact us</h2>
-      <p>Email:miikaecoresorthotel256@gmail.com</p>
-      <p>WhatsApp:+256786543290</p>
-      <p>website:www.miikaecoresorthotel.com</p>
-    </footer>
   </body>
 </html>
