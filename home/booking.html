@@ -3,118 +3,136 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>booking</title>
+    <title>Booking · Miika Eco Resort</title>
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css" />
+    <!-- separate CSS file: booking.css -->
     <link rel="stylesheet" href="../style/booking.css" />
   </head>
   <body>
-    <header>
-      <div class="logo">
-        <img src="../images/m logo.png" alt=" m logo" width="200" />
-      </div>
-      <div>
+    <!-- full-page background -->
+    <div class="page-bg"></div>
+
+    <!-- main glass container -->
+    <div class="main-wrapper">
+      <header>
+        <div class="logo">
+          <!-- replace with your own: ../images/m logo.png -->
+          <img src="https://via.placeholder.com/200x80/2f4f3a/dfe8d5?text=🌿+Miika+Eco" alt="Miika Eco Resort logo" width="200" />
+        </div>
         <nav>
           <ul>
-            <li><a href="home.html">Home</a></li>
-            <li><a href="about.html">About</a></li>
-            <li><a href="gallery.html">Gallery</a></li>
-            <li><a href="booking.html">Bookings</a></li>
-            <li><a href="application.html">Application</a></li>
+            <li><a href="home.html"><i class="fas fa-home"></i> Home</a></li>
+            <li><a href="about.html"><i class="fas fa-leaf"></i> About</a></li>
+            <li><a href="gallery.html"><i class="fas fa-images"></i> Gallery</a></li>
+            <li><a href="booking.html" class="active"><i class="fas fa-calendar-check"></i> Bookings</a></li>
+            <li><a href="application.html"><i class="fas fa-user-plus"></i> Application</a></li>
           </ul>
         </nav>
-      </div>
-    </header>
-    <section class="hero">
-    <h1>Book Your Stay</h1>
-    <h2>Your Escape Begins at Miika</h2>
-    <p class="home">
-      Step into a world where sustainable luxury meets natural serenity. Whether
-      you're planning a romantic getaway, a family vacation, or a peaceful
-      retreat, Miika Eco Resort Hotel offers an unforgettable experience
-      designed just for you. Reserve your stay today and let nature welcome you.
-    </p>
-    <h3>Booking Form</h3>
-    <p class="home">
-      Use the form below to book your stay with us. Enter your details, select
-      your preferred dates, and submit the form.<br />
-      Our staff will contact you to confirm your reservation and provide any
-      additional information you may need.
-    </p>
-    </section>
-    <div class="container">
-      <div class="apply-box">
-        <form>
+      </header>
+
+      <!-- booking content -->
+      <section class="booking-section">
+        <!-- intro -->
+        <div class="booking-intro">
+          <h1><i class="fas fa-calendar-alt" style="color: #3f7850; margin-right: 10px;"></i> Book Your Stay</h1>
+          <h2>Your Escape Begins at Miika</h2>
+          <p class="intro-text">
+            Step into a world where sustainable luxury meets natural serenity. Whether
+            you're planning a romantic getaway, a family vacation, or a peaceful
+            retreat, Miika Eco Resort Hotel offers an unforgettable experience
+            designed just for you. Reserve your stay today and let nature welcome you.
+          </p>
+        </div>
+
+        <!-- form section -->
+        <div class="form-section">
+          <h3><i class="fas fa-pen" style="color: #3f7850; margin-right: 8px;"></i> Booking Form</h3>
+          <p class="form-desc">
+            Use the form below to book your stay with us. Enter your details, select
+            your preferred dates, and submit the form. Our staff will contact you to
+            confirm your reservation and provide any additional information you may need.
+          </p>
+
           <div class="form-container">
-            <div class="form-control">
-              <label for="fullname">Full name</label>
-              <input type="text" id="fullname" />
-            </div>
-            <div class="form-control">
-              <label for="email">Email</label>
-              <input type="email" id="email" />
-            </div>
-            <div class="form-control">
-              <label for="phonenumber">Phone Number</label>
-              <input type="phone number" />
-            </div>
-            <div class="form-control">
-              <label for="date">Check-in Date</label>
-              <input type="date" />
-            </div>
-            <div class="form-control">
-              <label for="date">Check-out Date</label>
-              <input type="date" />
-            </div>
-            <div class="form-control">
-              <label for="guests">Number Of Guests</label>
-              <input type="number" />
-            </div>
-            <div class="form-control">
-              <label for="rooms">Room Type</label>
-              <label
-                ><input
-                  type="radio"
-                  name="Room Type"
-                  value="single room"
-                />Single Room</label
-              >
-              <label
-                ><input
-                  type="radio"
-                  name="Room Type"
-                  value="double room"
-                />Double Room</label
-              >
-              <label
-                ><input
-                  type="radio"
-                  name="Room Type"
-                  value="deluxe room"
-                />Deluxe Room</label
-              >
-              <label
-                ><input
-                  type="radio"
-                  name="Room Type"
-                  value="family room"
-                />Family Room</label
-              >
-            </div>
-            <div class="textarea-control">
-              <label for="message">Special Requests</label>
-              <textarea name="" id="message"></textarea>
-            </div>
-            <div class="button-container">
-              <button type="submit">Confirm Booking</button>
-            </div>
+            <form>
+              <div class="form-grid">
+                <!-- Full Name -->
+                <div class="form-control">
+                  <label for="fullname"><i class="fas fa-user"></i> Full Name</label>
+                  <input type="text" id="fullname" placeholder="e.g. John Doe" required />
+                </div>
+
+                <!-- Email -->
+                <div class="form-control">
+                  <label for="email"><i class="fas fa-envelope"></i> Email</label>
+                  <input type="email" id="email" placeholder="you@example.com" required />
+                </div>
+
+                <!-- Phone Number -->
+                <div class="form-control">
+                  <label for="phone"><i class="fas fa-phone"></i> Phone Number</label>
+                  <input type="tel" id="phone" placeholder="+256 700 000 000" required />
+                </div>
+
+                <!-- Check-in Date -->
+                <div class="form-control">
+                  <label for="checkin"><i class="fas fa-calendar-plus"></i> Check-in Date</label>
+                  <input type="date" id="checkin" required />
+                </div>
+
+                <!-- Check-out Date -->
+                <div class="form-control">
+                  <label for="checkout"><i class="fas fa-calendar-minus"></i> Check-out Date</label>
+                  <input type="date" id="checkout" required />
+                </div>
+
+                <!-- Number of Guests -->
+                <div class="form-control">
+                  <label for="guests"><i class="fas fa-users"></i> Number of Guests</label>
+                  <input type="number" id="guests" min="1" max="20" placeholder="2" required />
+                </div>
+
+                <!-- Room Type (Radio) -->
+                <div class="form-control room-type">
+                  <label><i class="fas fa-bed"></i> Room Type</label>
+                  <div class="radio-group">
+                    <label><input type="radio" name="roomType" value="single" checked /> Single Room</label>
+                    <label><input type="radio" name="roomType" value="double" /> Double Room</label>
+                    <label><input type="radio" name="roomType" value="deluxe" /> Deluxe Room</label>
+                    <label><input type="radio" name="roomType" value="family" /> Family Room</label>
+                    <label><input type="radio" name="roomType" value="suite" /> Suite</label>
+                    <label><input type="radio" name="roomType" value="villa" /> Eco Villa</label>
+                  </div>
+                </div>
+
+                <!-- Special Requests (textarea) -->
+                <div class="form-control textarea-control">
+                  <label for="requests"><i class="fas fa-comment"></i> Special Requests</label>
+                  <textarea id="requests" rows="4" placeholder="Any special requirements, dietary needs, or occasions we should know about?"></textarea>
+                </div>
+              </div>
+
+              <!-- Submit Button -->
+              <div class="button-container">
+                <button type="submit"><i class="fas fa-check-circle"></i> Confirm Booking</button>
+              </div>
+            </form>
           </div>
-        </form>
-      </div>
+        </div>
+      </section>
+
+      <!-- footer -->
+      <footer>
+        <div class="contact-info">
+          <p><i class="fas fa-envelope"></i> miikaecoresorthotel256@gmail.com</p>
+          <p><i class="fab fa-whatsapp"></i> +256 786 543 290</p>
+          <p><i class="fas fa-globe"></i> www.miikaecoresorthotel.com</p>
+        </div>
+        <div class="footer-tag">
+          <i class="fas fa-tree"></i> inspired by nature · since 2022
+        </div>
+      </footer>
     </div>
-    <footer>
-      <h2>Contact us</h2>
-      <p>Email:miikaecoresorthotel256@gmail.com</p>
-      <p>WhatsApp:+256786543290</p>
-      <p>website:www.miikaecoresorthotel.com</p>
-    </footer>
   </body>
 </html>
